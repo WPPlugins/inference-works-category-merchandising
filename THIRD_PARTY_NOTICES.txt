@@ -1,0 +1,7 @@
+# Pochodzenie
+
+Wzorce menu, licencjonowania i pakowania: Inference Works – Recommendations for WooCommerce, GPL-2.0-or-later, Inference Works Sp. z o.o. Dokładna lista w HANDOFF.md. Free nie zawiera SDK Freemius ani bibliotek runtime Composer. Sortowanie używa jQuery UI Sortable dostarczanego przez WordPress.
+
+Pro: RuleRanker, wspólna polityka statusów, AttributionMath i szkielet atrybucji/raportów WC_Email są adaptacjami własnego kodu Recommendations na GPL-2.0-or-later, przeniesionymi do osobnej przestrzeni nazw.
+
+Wyłącznie Source zawiera niezmodyfikowany Freemius WordPress SDK **2.13.5**, Freemius Inc., GNU GPL version 3 (oryginalny tekst `freemius/LICENSE.txt` i nagłówki pozostawione). Skopiowano oficjalną kopię SDK z repo Recommendations; nie kopiowano ID, public key ani gatekeepera tego produktu. Własny kod GPL-2.0-or-later może być łączony na warunkach GPLv3. SDK nie jest inicjalizowany z pustą konfiguracją, Free nie zawiera SDK. Faktyczny preprocessing i odbiór prawdziwego SDK wymagają osobnego testowego produktu Freemius i kluczy.
